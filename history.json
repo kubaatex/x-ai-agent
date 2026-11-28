@@ -2555,5 +2555,17 @@
     "source_link": "",
     "image_url": "",
     "decision_process": null
+  },
+  {
+    "timestamp": "2026-11-28T22:29:25.828852",
+    "post_id": "6b0b55c45d4376bde3e2da0f",
+    "status": "error",
+    "channel": "@dailycontent67",
+    "tweet_text": "4 underrated AI tools saving devs 10+ hours a week:\n\n1. v0 — instant UI components from text\n2. Whisper — flawless local audio transcribing\n3. Bolt — full-stack app setup in seconds\n4. NotebookLM — instant research synthesis\n\nBookmark this for your next build.",
+    "format": "VALUE_BOMB_LIST",
+    "source_title": "Pillar: VALUE_BOMB_LIST",
+    "source_link": "",
+    "image_url": "",
+    "decision_process": null
   }
 ]
