@@ -2579,5 +2579,17 @@
     "source_link": "",
     "image_url": "",
     "decision_process": null
+  },
+  {
+    "timestamp": "2026-11-29T22:39:42.467056",
+    "post_id": "6b0ca9adf3fb620256733d34",
+    "status": "error",
+    "channel": "@dailycontent67",
+    "tweet_text": "Jensen Huang in closed-door hearings isn't about antitrust.\n\nWashington realizes AI dominance runs entirely on Nvidia silicon. They aren't trying to regulate compute—they're trying to nationalize the supply chain.\n\nIs Nvidia a private firm or a state utility?",
+    "format": "BREAKING_TECH_TAKE",
+    "source_title": "Jensen Huang scheduled to testify before Congress this week",
+    "source_link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&amp;strip=all&amp;crop=0%2C11.076427579259%2C100%2C77.847144841482&amp;w=1200",
+    "decision_process": null
   }
 ]
