@@ -2567,5 +2567,17 @@
     "source_link": "",
     "image_url": "",
     "decision_process": null
+  },
+  {
+    "timestamp": "2026-11-29T15:27:48.058820",
+    "post_id": "6b0c4472fdca5b4894dd1751",
+    "status": "error",
+    "channel": "@dailycontent67",
+    "tweet_text": "Stop trying to automate your codebase with autonomous AI agents.\n\nStart building deterministic scripts for repetitive tasks.\n\n90% of devs waste weeks debugging AI hallucinations when simple code solves it in minutes. Depth beats hype every single time.",
+    "format": "CONTRARIAN_STOP_START",
+    "source_title": "Pillar: CONTRARIAN_STOP_START",
+    "source_link": "",
+    "image_url": "",
+    "decision_process": null
   }
 ]
