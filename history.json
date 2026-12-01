@@ -2591,5 +2591,17 @@
     "source_link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&amp;strip=all&amp;crop=0%2C11.076427579259%2C100%2C77.847144841482&amp;w=1200",
     "decision_process": null
+  },
+  {
+    "timestamp": "2026-12-01T08:57:02.894797",
+    "post_id": "6b0e8bdd84ac024153588c76",
+    "status": "error",
+    "channel": "@dailycontent67",
+    "tweet_text": "What’s the single biggest bottleneck in software dev right now?\n\nA) LLM code quality\nB) Context window limits\nC) API latency & pricing\nD) Human review speed\n\nWhich one is slowing you down most?",
+    "format": "COMMUNITY_POLL_QUESTION",
+    "source_title": "Pillar: COMMUNITY_POLL_QUESTION",
+    "source_link": "",
+    "image_url": "",
+    "decision_process": null
   }
 ]
