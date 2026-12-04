@@ -2627,5 +2627,17 @@
     "source_link": "",
     "image_url": "",
     "decision_process": null
+  },
+  {
+    "timestamp": "2026-12-04T23:13:23.899299",
+    "post_id": "6b134912eaa13026b61bbfb7",
+    "status": "error",
+    "channel": "@dailycontent67",
+    "tweet_text": "DC defending Nvidia isn't about protecting Jensen.\n\nTech elites think this is about compliance. In reality, politicians just realized America's entire AI edge hinges on one chipmaker.\n\nIs Nvidia too strategic to regulate, or is US AI too big to fail?",
+    "format": "BREAKING_TECH_TAKE",
+    "source_title": "Trump is flip-flopping on Jensen Huang — or is he?",
+    "source_link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&amp;strip=all&amp;crop=0%2C12.22929670334%2C100%2C75.541406593319&amp;w=1200",
+    "decision_process": null
   }
 ]
