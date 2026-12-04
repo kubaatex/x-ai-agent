@@ -2603,5 +2603,17 @@
     "source_link": "",
     "image_url": "",
     "decision_process": null
+  },
+  {
+    "timestamp": "2026-12-04T06:58:16.849505",
+    "post_id": "6b1264875735135501348cae",
+    "status": "error",
+    "channel": "@dailycontent67",
+    "tweet_text": "The gap between solo builders and 10-person dev teams is wild.\n\nBefore: 2 days spent manually wiring API integrations and boilerplate.\n\nNow: Single prompt to live endpoint in 10 minutes.\n\nExecution speed is no longer your bottleneck—your clarity of thought is.",
+    "format": "BEFORE_AFTER",
+    "source_title": "Pillar: BEFORE_AFTER",
+    "source_link": "",
+    "image_url": "",
+    "decision_process": null
   }
 ]
