@@ -2639,5 +2639,17 @@
     "source_link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&amp;strip=all&amp;crop=0%2C12.22929670334%2C100%2C75.541406593319&amp;w=1200",
     "decision_process": null
+  },
+  {
+    "timestamp": "2026-12-05T15:32:14.684600",
+    "post_id": "6b142e7db72dcf877c4477b1",
+    "status": "error",
+    "channel": "@dailycontent67",
+    "tweet_text": "Stop chasing every new AI framework on GitHub.\n\nStart mastering core system design and SQL optimization.\n\n90% of devs glue together brittle wrappers instead of solving basic bottlenecks. Hype builds bloated software.\n\nDepth beats breadth every single time.",
+    "format": "CONTRARIAN_STOP_START",
+    "source_title": "Pillar: CONTRARIAN_STOP_START",
+    "source_link": "",
+    "image_url": "",
+    "decision_process": null
   }
 ]
