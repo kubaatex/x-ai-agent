@@ -2651,5 +2651,17 @@
     "source_link": "",
     "image_url": "",
     "decision_process": null
+  },
+  {
+    "timestamp": "2026-12-05T22:41:20.904438",
+    "post_id": "6b14930f8f3fff7d7296bba9",
+    "status": "error",
+    "channel": "@dailycontent67",
+    "tweet_text": "The speed of shipping has completely detached from team size.\n\nBefore: 3 days configuring schemas and boilerplate to test one feature.\n\nNow: 10 minutes from prompt to live URL.\n\nThe bottleneck is no longer execution. It’s clarity.",
+    "format": "BEFORE_AFTER",
+    "source_title": "Pillar: BEFORE_AFTER",
+    "source_link": "",
+    "image_url": "",
+    "decision_process": null
   }
 ]
