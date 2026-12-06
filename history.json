@@ -2675,5 +2675,17 @@
     "source_link": "",
     "image_url": "",
     "decision_process": null
+  },
+  {
+    "timestamp": "2026-12-06T22:46:07.703179",
+    "post_id": "6b15e5aee73672f5f7c7ea71",
+    "status": "error",
+    "channel": "@dailycontent67",
+    "tweet_text": "Apple's rumored AI Agent Store isn't a feature—it's a tollbooth.\n\nThey don't need the best model to win. Owning where agents execute tasks locks in a 30% tax on the autonomous economy.\n\nCan open-source agents bypass iOS, or is the hardware bottleneck too strong?",
+    "format": "BREAKING_TECH_TAKE",
+    "source_title": "Apple could build an App Store for AI agents",
+    "source_link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.727837220746%2C100%2C78.544325558509&amp;w=1200",
+    "decision_process": null
   }
 ]
