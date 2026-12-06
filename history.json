@@ -2663,5 +2663,17 @@
     "source_link": "",
     "image_url": "",
     "decision_process": null
+  },
+  {
+    "timestamp": "2026-12-06T15:34:23.303150",
+    "post_id": "6b15807e9b3fd5a6bb2aa8b1",
+    "status": "error",
+    "channel": "@dailycontent67",
+    "tweet_text": "The numbers don't lie:\n\n• PR review times dropped from 4 hours to 14 minutes.\n• 72% of new repos start with AI boilerplate.\n\nThe bottleneck is no longer writing code—it's system design and product judgment.\n\nThe shift is happening faster than expected.",
+    "format": "DATA_BENCHMARK",
+    "source_title": "Pillar: DATA_BENCHMARK",
+    "source_link": "",
+    "image_url": "",
+    "decision_process": null
   }
 ]
