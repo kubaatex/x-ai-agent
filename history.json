@@ -2711,5 +2711,17 @@
     "source_link": "",
     "image_url": "",
     "decision_process": null
+  },
+  {
+    "timestamp": "2026-12-08T19:29:32.925458",
+    "post_id": "6b185a9bc731c7cb6cd1989c",
+    "status": "error",
+    "channel": "@dailycontent67",
+    "tweet_text": "You're building a new SaaS MVP this weekend. You can only pick ONE model to power it:\n\nA) Claude 3.5 Sonnet\nB) OpenAI o1\nC) Llama 3.3 70B\nD) Gemini 1.5 Pro\n\nWhich one gets your API key?",
+    "format": "COMMUNITY_POLL_QUESTION",
+    "source_title": "Pillar: COMMUNITY_POLL_QUESTION",
+    "source_link": "",
+    "image_url": "",
+    "decision_process": null
   }
 ]
