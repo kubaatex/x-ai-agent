@@ -2699,5 +2699,17 @@
     "source_link": "",
     "image_url": "",
     "decision_process": null
+  },
+  {
+    "timestamp": "2026-12-08T06:25:35.543426",
+    "post_id": "6b17a2deee2d0d4882194a51",
+    "status": "error",
+    "channel": "@dailycontent67",
+    "tweet_text": "Stop fine-tuning LLMs for basic apps.\n\nStart mastering RAG and clean context design.\n\n90% of builders waste thousands on GPU compute when basic indexing solves the same problem. Fine-tuning just locks in stale weights.\n\nDepth beats breadth every single time.",
+    "format": "CONTRARIAN_STOP_START",
+    "source_title": "Pillar: CONTRARIAN_STOP_START",
+    "source_link": "",
+    "image_url": "",
+    "decision_process": null
   }
 ]
