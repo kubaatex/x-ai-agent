@@ -2735,5 +2735,17 @@
     "source_link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK428_CRYPTO_D.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
     "decision_process": null
+  },
+  {
+    "timestamp": "2026-12-10T22:29:31.930623",
+    "post_id": "6b1b27ca03cb1d9c11a23f89",
+    "status": "error",
+    "channel": "@dailycontent67",
+    "tweet_text": "The speed of shipping has completely detached from team size.\n\nBefore: 3 days lost to boilerplate, auth, and database schemas.\nNow: A single prompt to a live MVP in 15 minutes.\n\nSolo builders with AI workflows are routinely out-executing 10-person engineering teams.",
+    "format": "BEFORE_AFTER",
+    "source_title": "Pillar: BEFORE_AFTER",
+    "source_link": "",
+    "image_url": "",
+    "decision_process": null
   }
 ]
