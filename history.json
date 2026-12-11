@@ -2747,5 +2747,17 @@
     "source_link": "",
     "image_url": "",
     "decision_process": null
+  },
+  {
+    "timestamp": "2026-12-11T23:19:48.257538",
+    "post_id": "6b1c85136424bceeb2e691e8",
+    "status": "error",
+    "channel": "@dailycontent67",
+    "tweet_text": "The numbers don't lie:\n\n• 76% of dev teams use AI daily\n• PR resolution is 40% faster\n• Junior output is up 3x\n\nWriting code isn't the bottleneck anymore—system architecture is.\n\nThe shift is happening faster than expected.",
+    "format": "DATA_BENCHMARK",
+    "source_title": "Pillar: DATA_BENCHMARK",
+    "source_link": "",
+    "image_url": "",
+    "decision_process": null
   }
 ]
