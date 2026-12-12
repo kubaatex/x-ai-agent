@@ -2759,5 +2759,17 @@
     "source_link": "",
     "image_url": "",
     "decision_process": null
+  },
+  {
+    "timestamp": "2026-12-12T21:59:44.757061",
+    "post_id": "6b1dc3cfe4127730e185b729",
+    "status": "error",
+    "channel": "@dailycontent67",
+    "tweet_text": "4 underrated AI tools that save 10 hours of dev time:\n\n1. v0 — prompt-to-UI React components\n2. Ollama — run LLMs locally offline\n3. NotebookLM — research synthesis from PDFs\n4. Whisper — zero-latency audio transcription\n\nBookmark this for your next build.",
+    "format": "VALUE_BOMB_LIST",
+    "source_title": "Pillar: VALUE_BOMB_LIST",
+    "source_link": "",
+    "image_url": "",
+    "decision_process": null
   }
 ]
