@@ -2771,5 +2771,17 @@
     "source_link": "",
     "image_url": "",
     "decision_process": null
+  },
+  {
+    "timestamp": "2026-12-13T21:23:10.234321",
+    "post_id": "6b1f0cbd5764005428a0e56a",
+    "status": "error",
+    "channel": "@dailycontent67",
+    "tweet_text": "AI hacker agents just got defeated by the simplest trap: video games.\n\nDecoy games in target servers completely paralyzed autonomous attacks. AI defense isn't about stronger encryption—it's about cognitive honeypots.\n\nAre AI agents ready for production?",
+    "format": "BREAKING_TECH_TAKE",
+    "source_title": "Researchers derailed AI cyberattacks with video games",
+    "source_link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&amp;strip=all&amp;crop=0.10125%2C0%2C99.7975%2C100&amp;w=1200",
+    "decision_process": null
   }
 ]
