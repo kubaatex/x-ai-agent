@@ -2783,5 +2783,17 @@
     "source_link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&amp;strip=all&amp;crop=0.10125%2C0%2C99.7975%2C100&amp;w=1200",
     "decision_process": null
+  },
+  {
+    "timestamp": "2026-12-15T01:26:10.976457",
+    "post_id": "6b209731de170f7913c06e8e",
+    "status": "error",
+    "channel": "@dailycontent67",
+    "tweet_text": "Stop building multi-agent systems for basic workflows.\n\nStart writing deterministic code around one solid LLM call.\n\n90% of devs stack hype frameworks to hide bad prompts and dirty data. Simple code scales; orchestration chaos doesn't.\n\nDepth beats breadth.",
+    "format": "CONTRARIAN_STOP_START",
+    "source_title": "Pillar: CONTRARIAN_STOP_START",
+    "source_link": "",
+    "image_url": "",
+    "decision_process": null
   }
 ]
