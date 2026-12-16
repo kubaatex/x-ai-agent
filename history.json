@@ -2795,5 +2795,17 @@
     "source_link": "",
     "image_url": "",
     "decision_process": null
+  },
+  {
+    "timestamp": "2026-12-16T02:14:28.089727",
+    "post_id": "6b21f40215fab30c3c4d06ea",
+    "status": "error",
+    "channel": "@dailycontent67",
+    "tweet_text": "Solo developers are out-pacing 10-person product teams.\n\nBefore: 2 weeks spent wiring auth, database schemas, and boilerplate.\n\nNow: 45 minutes of prompt chaining from spec to live build.\n\nLeverage isn't coding faster—it's skipping setup entirely.",
+    "format": "BEFORE_AFTER",
+    "source_title": "Pillar: BEFORE_AFTER",
+    "source_link": "",
+    "image_url": "",
+    "decision_process": null
   }
 ]
