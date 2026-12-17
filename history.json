@@ -2831,5 +2831,17 @@
     "source_link": "",
     "image_url": "",
     "decision_process": null
+  },
+  {
+    "timestamp": "2026-12-17T18:25:08.149501",
+    "post_id": "6b2429026490df8af31c2795",
+    "status": "error",
+    "channel": "@dailycontent67",
+    "tweet_text": "Stop spinning up dedicated vector databases for 5,000 docs.\n\nStart using Postgres and clean schemas.\n\nMost devs add retrieval complexity to mask bad data pipelines. If your underlying data is messy, semantic search won't save you.\n\nBoring architecture wins.",
+    "format": "CONTRARIAN_STOP_START",
+    "source_title": "Pillar: CONTRARIAN_STOP_START",
+    "source_link": "",
+    "image_url": "",
+    "decision_process": null
   }
 ]
