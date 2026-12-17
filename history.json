@@ -2819,5 +2819,17 @@
     "source_link": "",
     "image_url": "",
     "decision_process": null
+  },
+  {
+    "timestamp": "2026-12-17T12:55:36.548478",
+    "post_id": "6b23dbc71e8362c51a42546e",
+    "status": "error",
+    "channel": "@dailycontent67",
+    "tweet_text": "3 AI tools that kill 10+ hours of grunt work:\n\n1. NotebookLM — turns messy 50-page docs into clear insights\n2. Ollama — run open models locally with zero API cost\n3. Bolt.new — ship full-stack prototypes in 60 seconds\n\nWhich one are you testing first?",
+    "format": "VALUE_BOMB_LIST",
+    "source_title": "Pillar: VALUE_BOMB_LIST",
+    "source_link": "",
+    "image_url": "",
+    "decision_process": null
   }
 ]
