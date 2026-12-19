@@ -2855,5 +2855,17 @@
     "source_link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
     "decision_process": null
+  },
+  {
+    "timestamp": "2026-12-19T21:12:37.783173",
+    "post_id": "6b26f344544619e160c0ab33",
+    "status": "error",
+    "channel": "@dailycontent67",
+    "tweet_text": "The numbers don't lie:\n\n• 46% of production code is now AI-generated\n• Feature shipping speed is up 2.5x\n• Security patch frequency doubled\n\nWe aren't building faster systems, just debugging at scale.\n\nAre you seeing this in your day-to-day work?",
+    "format": "DATA_BENCHMARK",
+    "source_title": "Pillar: DATA_BENCHMARK",
+    "source_link": "",
+    "image_url": "",
+    "decision_process": null
   }
 ]
