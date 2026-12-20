@@ -2879,5 +2879,17 @@
     "source_link": "",
     "image_url": "",
     "decision_process": null
+  },
+  {
+    "timestamp": "2026-12-20T17:16:13.159107",
+    "post_id": "6b280d5c1ade8fa540ae0336",
+    "status": "error",
+    "channel": "@dailycontent67",
+    "tweet_text": "You get $1M to launch an AI startup, but you can only hire ONE human role.\n\nWhich one do you pick?\n\nA) Product Designer\nB) Senior Engineer\nC) Growth / GTM Lead\nD) Subject Matter Expert",
+    "format": "COMMUNITY_POLL_QUESTION",
+    "source_title": "Pillar: COMMUNITY_POLL_QUESTION",
+    "source_link": "",
+    "image_url": "",
+    "decision_process": null
   }
 ]
