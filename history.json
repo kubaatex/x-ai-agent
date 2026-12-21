@@ -2903,5 +2903,17 @@
     "source_link": "",
     "image_url": "",
     "decision_process": null
+  },
+  {
+    "timestamp": "2026-12-21T22:34:37.182445",
+    "post_id": "6b29a97bbbee64b45653841d",
+    "status": "error",
+    "channel": "@dailycontent67",
+    "tweet_text": "72% of senior devs now review more AI code than they write manually.\n\n• PR volume is up 3.4x YoY\n• PR review time doubled to 45 mins\n\nWe didn't kill the bottleneck—we just pushed it to code review.\n\nThe shift is happening faster than expected.",
+    "format": "DATA_BENCHMARK",
+    "source_title": "Pillar: DATA_BENCHMARK",
+    "source_link": "",
+    "image_url": "",
+    "decision_process": null
   }
 ]
